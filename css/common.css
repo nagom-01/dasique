@@ -1,0 +1,134 @@
+/* 공통 레이아웃 */
+    header, section, footer{
+        width:100%;
+    }
+    .wrap{
+        width: 100%;
+        letter-spacing: -0.3px;
+        line-height: 1.5;
+    }
+    section{
+        padding: 180px 9.58vw 70px;
+    }
+    
+     /* item-img */
+    .item_img{
+        width: 100%;
+        aspect-ratio: 4 / 5;
+        overflow: hidden;
+        position: relative;
+    }
+    .item_img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    /* item-text */
+    .item_txt{
+        display: flex;
+        flex-direction: column;
+        gap:8px;
+    }
+    .name{
+        width:100%;
+        font-size:20px;
+        font-weight:500;
+        text-align: left;
+        white-space: normal;
+        word-break: keep-all;
+        overflow-wrap: normal; 
+    }
+    .price{
+        display: flex;
+        gap:5px;
+        text-align: left;
+        align-items: center;
+    }
+    .before_sale{
+        color:#787878;
+        font-size: 16px;
+        font-weight: 500;
+        text-decoration: line-through;
+    }
+    .after_sale{
+        font-size: 20px;
+        font-weight: 500;
+    }
+    /* .item_sale */
+    .item_sale{
+        display:flex;
+        gap:5px;
+        padding-left:0;
+        list-style: none;
+    }
+    .item_sale li {
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+        height: 20px;
+    }
+    .sale{
+         background-image:url(../img/sale.png);
+        width:55px;
+    }
+    .soldout{
+        background-image: url(../img/soldout.png);
+        width:92px;
+    }
+    .new{
+        background-image: url(../img/new.png);
+        width:54px;
+    }
+    .sale20{
+        background-image:url(../img/20.png);
+        width: 45px;
+    }
+    .sale41{
+        background-image: url(../img/41.png);
+        width: 45px;
+    }
+    .sale25{
+        background-image: url(../img/25.png);
+        width: 45px;
+    }
+    .sale30{
+        background-image: url(../img/30.png);
+        width: 45px;
+    }
+    .sale18{
+        background-image: url(../img/18.png);
+        width:45px;
+    }
+    .sale10{
+        background-image: url(../img/10.png);
+        width:45px;
+    }
+    .sale29{
+        background-image: url(../img/29.png);
+        width: 45px;
+    }
+
+/* 공통 레이아웃 */
+
+/* 헤더 공통 */
+header{
+    background-color:rgba(255,255,255,0.5);
+    position: fixed;
+    top:0;
+    left:0;
+    z-index: 99;
+    
+}
+/* 헤더공통 */
+
+/* 섹션1 공통 */
+    .section1 {
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+    }
+/* 섹션1 공통 */
+
+   
